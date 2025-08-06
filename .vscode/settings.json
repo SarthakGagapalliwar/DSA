@@ -1,0 +1,24 @@
+{
+    "files.associations": {
+        "iostream": "cpp",
+        "system_error": "cpp",
+        "type_traits": "cpp",
+        "xlocnum": "cpp",
+        "xtr1common": "cpp",
+        "cmath": "cpp",
+        "utility": "cpp",
+        "ostream": "cpp",
+        "xutility": "cpp",
+        "xlocale": "cpp",
+        "stack": "cpp",
+        "vector": "cpp",
+        "queue": "cpp",
+        "algorithm": "cpp",
+        "list": "cpp",
+        "xhash": "cpp",
+        "xtree": "cpp",
+        "unordered_map": "cpp",
+        "iterator": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "enabled"
+}
